@@ -37,7 +37,7 @@ operating system, before you promote it.
 
 ## Requirements
 
-- Ruby 3.1 or newer (already satisfied if you use Cinc Workstation)
+- Ruby 4.0 or newer on the machine running Test Kitchen
 - A Test Kitchen **driver** to supply the machine — this gem only provisions.
   [kitchen-vagrant](https://github.com/test-kitchen/kitchen-vagrant),
   [kitchen-docker](https://github.com/test-kitchen/kitchen-docker), or any
