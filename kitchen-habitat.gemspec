@@ -23,7 +23,7 @@ Gem::Specification.new do |s|
 
   EOF
 
-  s.required_ruby_version = ">= 3.1"
+  s.required_ruby_version = ">= 4.0"
 
-  s.add_dependency "test-kitchen", ">= 3.0", "< 5"
+  s.add_dependency "test-kitchen", ">= 3.0", "< 6"
 end
